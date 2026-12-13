@@ -85,16 +85,26 @@
 // Console.WriteLine($"Сумма чётных чисел: {sum}");
 
 //задача A
-int[] numbes = { -7, 4, 12, -3, 0, 9, -2, 5 };
+// int[] numbes = { -7, 4, 12, -3, 0, 9, -2, 5 };
 
-int su = 0;
+// int su = 0;
 
-foreach (int number in numbes)
-{
-    if (number < 0)
-    {
-        su += number;
-    }
-}
+// foreach (int number in numbes)
+// {
+//     if (number < 0)
+//     {
+//         su += number;
+//     }
+// }
 
-Console.WriteLine($"Сумма отрицательных чисел: {su}");
+// Console.WriteLine($"Сумма отрицательных чисел: {su}");
+
+//индивидаул  4
+// int[] numbers = { 7, -4, 12, -9, 0, 3, -2, 15 };
+// int count = 0;
+
+// foreach(int i in numbers)
+// {
+//     if (i < 0){count++;}
+// }
+// Console.WriteLine(count);
